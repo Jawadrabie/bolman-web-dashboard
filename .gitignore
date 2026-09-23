@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local secrets — never commit (share `.env.example` instead)
+.env
+.env.local
+.env.*.local
+
+# Logs / cache
+*.log
+.npm-cache/
+.eslintcache
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Vite
+*.local
+
+# Local Netlify folder
+.netlify
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Compiled config artifacts (source of truth is the .ts version)
+vite.config.js
+vite.config.d.ts
+
+# Supabase CLI local link cache (contains project ref / pooler URL)
+supabase/.temp/
+
+# Local tool config
+.claude/
+
+# Internal reference notes / scratch (not part of the app)
+bolman_cursor_reference_pack/
+bolman_functions_and_math_formulas.pdf
+repo_tree.json
+"Complete extension from bookings.js"
+"Extend schedule 30days fixed.js"
+"Extend schedule 30days v2.js"

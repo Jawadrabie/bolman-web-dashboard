@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-feature-settings: "ss01";
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #6C63FF transparent;
+}
+
+.card-gradient {
+  background: radial-gradient(circle at top left, rgba(139, 233, 193, 0.18), transparent 28%),
+              linear-gradient(135deg, rgba(108, 99, 255, 0.12), rgba(255,255,255,0.7));
+}
+
+.dark .card-gradient {
+  background: radial-gradient(circle at top left, rgba(139, 233, 193, 0.12), transparent 30%),
+              linear-gradient(135deg, rgba(108, 99, 255, 0.16), rgba(27,29,39,0.94));
+}
+
+@media print {
+  aside,
+  header,
+  .no-print,
+  button,
+  .no-print-bg {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .card-gradient,
+  .dark .card-gradient {
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    box-shadow: none !important;
+  }
+}
+
+.print-only {
+  display: none;
+}
